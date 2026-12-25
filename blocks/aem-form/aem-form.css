@@ -1,0 +1,7 @@
+.aem-form .aem-form-frame {
+  display: block;
+  width: 100%;
+  min-height: 600px;
+  border: 1px solid var(--light-color, #eee);
+  border-radius: 8px;
+}

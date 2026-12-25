@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p105570-e988731.adobeaemcloud.com/bin/franklin.delivery/balaarumugamqd/poc-centene-aem/main"
+    type: "markup"
+    suffix: ".html"

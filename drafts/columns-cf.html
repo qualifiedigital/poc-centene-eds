@@ -1,0 +1,30 @@
+<html>
+<head>
+  <title>Columns + Content Fragment (local test)</title>
+  <!-- Same as head.html: the dev server does not inject it into --html-folder pages -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script nonce="aem" src="/scripts/aem.js" type="module"></script>
+  <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+  <link rel="stylesheet" href="/styles/styles.css"/>
+</head>
+<body>
+  <header></header>
+  <main>
+    <div>
+      <h1>Columns block calling HelloWorldFragmentServlet</h1>
+      <div class="columns">
+        <div>
+          <div>
+            <p>Left column. The Content Fragment text appears below.</p>
+            <p><a href="/content/dam/helloworld/hello-world">/content/dam/helloworld/hello-world</a></p>
+          </div>
+          <div>
+            <p>Right column.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>
