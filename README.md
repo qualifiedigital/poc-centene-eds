@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--poc-centene-aem--balaarumugamqd.aem.page/
-- Live: https://main--poc-centene-aem--balaarumugamqd.aem.live/
+- Preview: https://main--poc-centene-eds--balaarumugamqd.aem.page/
+- Live: https://main--poc-centene-eds--balaarumugamqd.aem.live/
 
 ## Documentation
 
