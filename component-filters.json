@@ -9,6 +9,7 @@
     "id": "section",
     "components": [
       "text",
+      "rich-text",
       "image",
       "button",
       "title",
@@ -40,5 +41,58 @@
       "button",
       "title"
     ]
+  },
+  {
+    "id": "richtext",
+    "components": [
+      "richtext"
+    ],
+    "rte": {
+      "toolbar": {
+        "format": [
+          "bold",
+          "italic",
+          "underline",
+          "strike",
+          "code_inline"
+        ],
+        "sr_script": [
+          "superscript",
+          "subscript"
+        ],
+        "blocks": [
+          "paragraph",
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "blockquote",
+          "code_block"
+        ],
+        "list": [
+          "bullet_list",
+          "ordered_list"
+        ],
+        "insert": [
+          "link",
+          "unlink",
+          "special_characters"
+        ],
+        "editor": [
+          "removeformat",
+          "paste_text"
+        ],
+        "sections": [
+          "format",
+          "sr_script",
+          "blocks",
+          "list",
+          "insert",
+          "editor"
+        ]
+      }
+    }
   }
 ]

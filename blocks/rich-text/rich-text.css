@@ -1,0 +1,36 @@
+/* Font (model field classes_font) */
+.rich-text.font-condensed {
+  font-family: var(--heading-font-family);
+}
+
+.rich-text.font-serif {
+  font-family: georgia, 'Times New Roman', serif;
+}
+
+.rich-text.font-mono {
+  font-family: 'Courier New', courier, monospace;
+}
+
+/* headings have their own font globally: follow the block font once one is chosen */
+.rich-text[class*="font-"] :is(h1, h2, h3, h4, h5, h6) {
+  font-family: inherit;
+}
+
+/* Text color (model field classes_color) */
+.rich-text.color-blue {
+  color: #1d3ecf;
+}
+
+.rich-text.color-green {
+  color: #05694b;
+}
+
+.rich-text.color-red {
+  color: #b3141c;
+}
+
+.rich-text blockquote {
+  margin-left: 0;
+  padding-left: 16px;
+  border-left: 4px solid currentcolor;
+}

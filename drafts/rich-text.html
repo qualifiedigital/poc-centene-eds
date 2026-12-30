@@ -1,0 +1,59 @@
+<html>
+<head>
+  <title>POC 6: rich-text block</title>
+  <!-- Same as head.html: the dev server does not inject it into --html-folder pages -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script nonce="aem" src="/scripts/aem.js" type="module"></script>
+  <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+  <link rel="stylesheet" href="/styles/styles.css"/>
+</head>
+<body>
+  <header></header>
+  <main>
+    <div>
+      <h1>POC 6: rich-text block with font and color options</h1>
+      <div class="rich-text">
+        <div>
+          <div>
+            <h2>Default</h2>
+            <p>Normal, <strong>bold</strong>, <em>italic</em>, <u>underline</u>, <del>strike</del>, H<sub>2</sub>O, x<sup>2</sup>, <code>code</code>.</p>
+            <ul><li>List item</li></ul>
+            <blockquote><p>A quote.</p></blockquote>
+          </div>
+        </div>
+      </div>
+      <div class="rich-text font-serif color-blue">
+        <div>
+          <div>
+            <h2>Serif + Blue</h2>
+            <p>Normal, <strong>bold</strong>, <em>italic</em>, <u>underline</u>, <del>strike</del>, H<sub>2</sub>O, x<sup>2</sup>, <code>code</code>.</p>
+            <ul><li>List item</li></ul>
+            <blockquote><p>A quote.</p></blockquote>
+          </div>
+        </div>
+      </div>
+      <div class="rich-text font-mono color-green">
+        <div>
+          <div>
+            <h2>Monospace + Green</h2>
+            <p>Normal, <strong>bold</strong>, <em>italic</em>, <u>underline</u>, <del>strike</del>, H<sub>2</sub>O, x<sup>2</sup>, <code>code</code>.</p>
+            <ul><li>List item</li></ul>
+            <blockquote><p>A quote.</p></blockquote>
+          </div>
+        </div>
+      </div>
+      <div class="rich-text font-condensed color-red">
+        <div>
+          <div>
+            <h2>Condensed + Red</h2>
+            <p>Normal, <strong>bold</strong>, <em>italic</em>, <u>underline</u>, <del>strike</del>, H<sub>2</sub>O, x<sup>2</sup>, <code>code</code>.</p>
+            <ul><li>List item</li></ul>
+            <blockquote><p>A quote.</p></blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>
