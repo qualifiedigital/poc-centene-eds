@@ -27,34 +27,6 @@
           "value": "",
           "label": "Text",
           "valueType": "string"
-        },
-        {
-          "component": "select",
-          "name": "classes_font",
-          "label": "Font",
-          "description": "Applies to the whole block",
-          "valueType": "string",
-          "value": "",
-          "options": [
-            { "name": "Default (Roboto)", "value": "" },
-            { "name": "Condensed", "value": "font-condensed" },
-            { "name": "Serif", "value": "font-serif" },
-            { "name": "Monospace", "value": "font-mono" }
-          ]
-        },
-        {
-          "component": "select",
-          "name": "classes_color",
-          "label": "Text Color",
-          "description": "Applies to the whole block",
-          "valueType": "string",
-          "value": "",
-          "options": [
-            { "name": "Default", "value": "" },
-            { "name": "Blue", "value": "color-blue" },
-            { "name": "Green", "value": "color-green" },
-            { "name": "Red", "value": "color-red" }
-          ]
         }
       ]
     }
@@ -72,6 +44,14 @@
           "insert": ["link", "unlink", "special_characters"],
           "editor": ["removeformat", "paste_text"],
           "sections": ["format", "sr_script", "blocks", "list", "insert", "editor"]
+        },
+        "actions": {
+          "h5": {
+            "label": "Blue text"
+          },
+          "h6": {
+            "label": "Serif text"
+          }
         }
       }
     }

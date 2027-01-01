@@ -1,32 +1,19 @@
-/* Font (model field classes_font) */
-.rich-text.font-condensed {
-  font-family: var(--heading-font-family);
+/* Toolbar styles: h5/h6 in Universal Editor, paragraphs on the site (see rich-text.js) */
+.rich-text :is(h5, h6, .blue-text, .serif-text) {
+  margin-top: 0.8em;
+  margin-bottom: 0.25em;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
 }
 
-.rich-text.font-serif {
-  font-family: georgia, 'Times New Roman', serif;
-}
-
-.rich-text.font-mono {
-  font-family: 'Courier New', courier, monospace;
-}
-
-/* headings have their own font globally: follow the block font once one is chosen */
-.rich-text[class*="font-"] :is(h1, h2, h3, h4, h5, h6) {
+.rich-text :is(h5, .blue-text) {
+  color: #1d3ecf;
   font-family: inherit;
 }
 
-/* Text color (model field classes_color) */
-.rich-text.color-blue {
-  color: #1d3ecf;
-}
-
-.rich-text.color-green {
-  color: #05694b;
-}
-
-.rich-text.color-red {
-  color: #b3141c;
+.rich-text :is(h6, .serif-text) {
+  font-family: georgia, 'Times New Roman', serif;
 }
 
 .rich-text blockquote {

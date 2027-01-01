@@ -92,6 +92,14 @@
           "insert",
           "editor"
         ]
+      },
+      "actions": {
+        "h5": {
+          "label": "Blue text"
+        },
+        "h6": {
+          "label": "Serif text"
+        }
       }
     }
   }

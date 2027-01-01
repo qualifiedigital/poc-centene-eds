@@ -6,7 +6,19 @@
 // this script should execute after script.js but before the the universal editor cors script
 // and any block being loaded
 
+// The text of a rich-text block uses its own toolbar: filter "richtext" in
+// blocks/rich-text/_rich-text.json. Set here, before the editor reads the page.
+function applyRichTextFilter(container) {
+  container.querySelectorAll('[data-aue-prop="text"], [data-richtext-prop="text"]').forEach((el) => {
+    if (!el.closest('.rich-text')) return;
+    if (el.dataset.richtextProp) el.dataset.richtextFilter = 'richtext';
+    else el.dataset.aueFilter = 'richtext';
+  });
+}
+
 export function decorateRichtext(container = document) {
+  applyRichTextFilter(container);
+
   function deleteInstrumentation(element) {
     delete element.dataset.richtextResource;
     delete element.dataset.richtextProp;
