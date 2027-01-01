@@ -1,11 +1,10 @@
 {
   "mappings": [
-    "/content/poc-centene-aem/language-masters/en/:/language-masters/en/",
+    "/content/poc-centene-aem/language-masters/en/:/",
     "/content/poc-centene-aem/us/es/:/us/es/",
     "/content/poc-centene-aem/us/es:/us/es/index",
     "/content/poc-centene-aem/fr/fr/:/fr/fr/",
-    "/content/poc-centene-aem/fr/fr:/fr/fr/index",
-    "/content/poc-centene-aem/:/"
+    "/content/poc-centene-aem/fr/fr:/fr/fr/index"
   ],
   "includes": [
     "/content/poc-centene-aem/"
