@@ -1,18 +1,23 @@
 // Edge Delivery drops inline colors, fonts and classes when a page is published, but keeps
-// headings. So the toolbar offers h5 as "Blue text" and h6 as "Serif text" (labels in
-// _rich-text.json), and they become styled paragraphs here.
-const TEXT_STYLES = { h5: 'blue-text', h6: 'serif-text' };
+// these tags. So the editor toolbar offers them as text styles (labels in _rich-text.json):
+// sub/sup are buttons for the selected words, h5/h6 are paragraph styles.
+const TEXT_STYLES = {
+  sub: { tag: 'span', className: 'blue-text' },
+  sup: { tag: 'span', className: 'serif-text' },
+  h5: { tag: 'p', className: 'blue-text' },
+  h6: { tag: 'p', className: 'serif-text' },
+};
 
 export default function decorate(block) {
-  // Universal Editor edits the original h5/h6, which rich-text.css styles the same way.
+  // Universal Editor edits the original tags, which rich-text.css styles the same way.
   if (block.dataset.aueResource) return;
 
-  Object.entries(TEXT_STYLES).forEach(([tag, className]) => {
-    block.querySelectorAll(tag).forEach((heading) => {
-      const paragraph = document.createElement('p');
-      paragraph.className = className;
-      paragraph.append(...heading.childNodes);
-      heading.replaceWith(paragraph);
+  Object.entries(TEXT_STYLES).forEach(([selector, { tag, className }]) => {
+    block.querySelectorAll(selector).forEach((original) => {
+      const styled = document.createElement(tag);
+      styled.className = className;
+      styled.append(...original.childNodes);
+      original.replaceWith(styled);
     });
   });
 }

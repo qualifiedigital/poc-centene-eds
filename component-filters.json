@@ -57,8 +57,8 @@
           "code_inline"
         ],
         "sr_script": [
-          "superscript",
-          "subscript"
+          "subscript",
+          "superscript"
         ],
         "blocks": [
           "paragraph",
@@ -86,14 +86,20 @@
         ],
         "sections": [
           "format",
-          "sr_script",
           "blocks",
           "list",
           "insert",
-          "editor"
+          "editor",
+          "sr_script"
         ]
       },
       "actions": {
+        "subscript": {
+          "label": "Blue text"
+        },
+        "superscript": {
+          "label": "Serif text"
+        },
         "h5": {
           "label": "Blue text"
         },

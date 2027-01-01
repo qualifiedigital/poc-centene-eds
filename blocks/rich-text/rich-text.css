@@ -1,5 +1,5 @@
-/* Toolbar styles: h5/h6 in Universal Editor, paragraphs on the site (see rich-text.js) */
-.rich-text :is(h5, h6, .blue-text, .serif-text) {
+/* Toolbar styles: original tags in Universal Editor, classes on the site (see rich-text.js) */
+.rich-text :is(h5, h6) {
   margin-top: 0.8em;
   margin-bottom: 0.25em;
   font-size: inherit;
@@ -7,12 +7,21 @@
   line-height: inherit;
 }
 
-.rich-text :is(h5, .blue-text) {
+.rich-text :is(sub, sup) {
+  font-size: inherit;
+  line-height: inherit;
+  vertical-align: baseline;
+}
+
+.rich-text :is(h5, sub, .blue-text) {
   color: #1d3ecf;
+}
+
+.rich-text h5 {
   font-family: inherit;
 }
 
-.rich-text :is(h6, .serif-text) {
+.rich-text :is(h6, sup, .serif-text) {
   font-family: georgia, 'Times New Roman', serif;
 }
 
